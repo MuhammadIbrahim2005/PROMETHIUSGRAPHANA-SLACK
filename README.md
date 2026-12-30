@@ -677,9 +677,3 @@ It reduces the need for manual monitoring by collecting Kubernetes metrics, eval
 The architecture can be extended to support production-grade observability, persistent monitoring data, additional alert rules, and automated incident response.
 
 ---
-
-**Project:** AWS EKS Kubernetes Monitoring & Slack Alerting  
-**Cluster:** `Ibrahim_EKS`  
-**Region:** `ap-southeast-2`  
-**Namespace:** `observability`  
-**Alert Channel:** `#node-alerts`
